@@ -113,6 +113,16 @@
       from { transform: translateX(100%); }
       to { transform: translateX(-100%); }
     }
+    .members-btn {
+  background-image: linear-gradient(
+    270deg,
+    #6f42c1,
+    #0dcaf0,
+    #198754,
+    #6f42c1
+  );
+  animation-delay: 3.4s, 0s, 0s;
+}
   </style>
 </head>
 <body>
@@ -127,6 +137,9 @@
 
     <!-- Login -->
     <button class="primary-btn login-btn" onclick="login()">Login</button>
+    <button class="primary-btn" onclick="members()">
+      Our Valued Members
+    </button>
 
     <a class="secondary-link" href="#">
       Install App from browser menu
@@ -149,6 +162,9 @@
     function login() {
       window.location.href = "https://iubabd.org/login";
     }
+    function members() {
+        window.location.href = "https://iubabd.org/members";
+      }
   </script>
 
 </body>
